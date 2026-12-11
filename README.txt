@@ -1,1 +1,10 @@
-BIK Widget source project. Android debug APK builds with the GitHub Actions workflow in .github/workflows/build.yml.
+BIK Widget — обновлённый исходный проект
+
+Изменения:
+- название пары показывается вместе с преподавателем, затем аудитория в скобках;
+- список расписания из онлайн-таблицы проверяется каждые 30 минут;
+- кнопку ручного обновления можно нажать в приложении;
+- встроенная резервная копия расписания взята из присланного файла и содержит пары по 12 СДУ по 12 декабря 2026 года.
+
+Для сборки APK нужны JDK 17, Android SDK 34 и Gradle 8.7. Команда сборки: gradle assembleDebug.
+GitHub Actions workflow в .github/workflows/build.yml также собирает debug APK.
